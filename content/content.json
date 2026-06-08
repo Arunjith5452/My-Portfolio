@@ -1,0 +1,719 @@
+{
+  "global": {
+    "openToWork": true,
+    "openToWorkText": "Open to Work",
+    "location": "Kakkanchery, Malappuram, Kerala",
+    "navItems": [
+      {
+        "href": "/",
+        "label": "Home"
+      },
+      {
+        "href": "/about",
+        "label": "About"
+      },
+      {
+        "href": "/experience",
+        "label": "Experience"
+      },
+      {
+        "href": "/projects",
+        "label": "Projects"
+      },
+      {
+        "href": "/skills",
+        "label": "Skills"
+      },
+      {
+        "href": "/contact",
+        "label": "Contact"
+      }
+    ]
+  },
+  "header": {
+    "home": {
+      "href": "/",
+      "label": "A",
+      "ariaLabel": "Go to home"
+    },
+    "mobile": {
+      "icon": "ph:arrow-up-right"
+    }
+  },
+  "home": {
+    "title": "Arunjith K S",
+    "name": "Arunjith K S",
+    "titles": [
+      "Full Stack Developer",
+      "React & Next.js Developer",
+      "Node.js Backend Engineer",
+      "Software Engineer"
+    ],
+    "tagline": "Full Stack Developer with strong experience in building scalable, production-ready web applications using React, Next.js, Node.js, and TypeScript.",
+    "cta": {
+      "primary": {
+        "text": "About Me",
+        "url": "/about",
+        "icon": "mdi:account-outline",
+        "ariaLabel": "Learn more about me"
+      },
+      "secondary": {
+        "text": "View Work",
+        "url": "/projects",
+        "icon": "mdi:eye-outline",
+        "ariaLabel": "View my work"
+      }
+    },
+    "stats": [
+      {
+        "value": 2,
+        "suffix": "+",
+        "label": "Years Experience"
+      },
+      {
+        "value": 15,
+        "suffix": "+",
+        "label": "Tech Stacks"
+      },
+      {
+        "value": 5,
+        "suffix": "+",
+        "label": "Projects Delivered"
+      }
+    ]
+  },
+  "about": {
+    "title": "About",
+    "label": "Get to know me",
+    "openToWorkText": "Available for opportunities",
+    "descriptionHeader": "",
+    "description": "<p><strong>Hi, I\u2019m Arunjith K S</strong> \u2014 a <em>Full Stack Developer</em> passionate about writing clean code, designing reliable systems, and delivering high-quality user experiences.</p><p>My expertise spans building scalable, production-ready web applications using <strong>React, Next.js, Node.js, Express.js, TypeScript, MongoDB, and PostgreSQL</strong>. I actively use architectures like <em>Clean Architecture</em>, <em>Repository Architecture</em>, and <em>MVC</em>, combined with best practices like SOLID and OOP.</p><p>I'm experienced in setting up cloud infrastructure with <strong>AWS (EC2, S3, Amplify), Docker, Nginx, and CI/CD pipelines</strong>, as well as integrating real-time functionality with WebRTC and Socket.IO, and processing payments using Razorpay and Stripe.</p>",
+    "image": {
+      "url": "/static/images/profile-final.png",
+      "size": {
+        "width": 2252,
+        "height": 2526
+      }
+    },
+    "cv": {
+      "download": "arunjith-resume.pdf"
+    },
+    "cta": {
+      "primary": {
+        "text": "Download CV",
+        "url": "/static/documents/arunjith-resume.pdf",
+        "icon": "mdi:download",
+        "ariaLabel": "Download CV as PDF"
+      },
+      "secondary": {
+        "text": "Get in Touch",
+        "url": "/contact",
+        "icon": "mdi:message-text-outline",
+        "ariaLabel": "Go to contact page"
+      }
+    },
+    "highlights": [
+      {
+        "icon": "mdi:react",
+        "title": "Frontend Engineering",
+        "sub": "React, Next.js, Tailwind CSS, Redux, Zustand"
+      },
+      {
+        "icon": "mdi:server-network",
+        "title": "Backend Engineering",
+        "sub": "Node.js, Express.js, REST APIs, JWT, MongoDB, PostgreSQL"
+      },
+      {
+        "icon": "mdi:cloud-upload",
+        "title": "Cloud & DevOps",
+        "sub": "Docker, AWS (EC2, S3, Amplify), Nginx, CI/CD Pipelines"
+      },
+      {
+        "icon": "mdi:video-vintage",
+        "title": "Real-time & AI",
+        "sub": "WebRTC, Socket.IO, OpenRouter API Integration"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience & Education",
+    "label": "Where I've worked",
+    "done": {
+      "icon": "emojione:hourglass-done"
+    },
+    "items": [
+      {
+        "company": "Brototype, Calicut",
+        "title": "Full Stack Engineering Program",
+        "years": "Oct 2024 - May 2026",
+        "description": "Intensive, project-driven training program focusing on modern full-stack web development. Developed complex platforms like DevCollab and FashionKart utilizing the MERN/MEN stack, Next.js, WebRTC, and AWS deployment.",
+        "mainTech": [
+          "React",
+          "Next.js",
+          "Node.js",
+          "Express.js",
+          "MongoDB"
+        ],
+        "icon": "mdi:school",
+        "technologies": [
+          "TypeScript",
+          "Docker",
+          "AWS EC2",
+          "PostgreSQL",
+          "WebRTC"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "label": "What I've built",
+    "items": [
+      {
+        "title": "DevCollab",
+        "startDate": "2024",
+        "description": "A full-stack collaboration platform integrating project creators and contributors into a single ecosystem with AI-powered matching and real-time interaction. Features multi-user onboarding with role-based collaboration, Kanban task management, automated GitHub integration using GitHub OAuth, real-time group video calls via WebRTC, and an AI Contributor Recommendation Engine using OpenRouter API.",
+        "theme": {
+          "text": "light",
+          "border": "light",
+          "background": "dark"
+        },
+        "thumbnail": "mdi:account-group",
+        "images": [
+          {
+            "url": "/static/images/projects/devcollab/devcollab.png",
+            "size": {
+              "width": 1280,
+              "height": 800
+            }
+          }
+        ],
+        "url": "https://devcollab.arunjith.site",
+        "technologies": [
+          {
+            "class": "devicon:nextjs",
+            "name": "Next.js"
+          },
+          {
+            "class": "devicon:nodejs",
+            "name": "Node.js"
+          },
+          {
+            "class": "devicon:mongodb",
+            "name": "MongoDB"
+          },
+          {
+            "class": "simple-icons:webrtc",
+            "name": "WebRTC"
+          },
+          {
+            "class": "devicon:docker",
+            "name": "Docker"
+          },
+          {
+            "class": "devicon:amazonwebservices-wordmark",
+            "name": "AWS"
+          }
+        ]
+      },
+      {
+        "title": "FashionKart",
+        "startDate": "2024",
+        "description": "A scalable clothing marketplace focused on high performance, clean user experience, and secure commercial workflows. Features responsive storefront with session-based authentication, cart, wishlist, real-time order tracking, secure payment flows using Razorpay, and an advanced admin dashboard. Built with a custom wallet system and optimized discount engine.",
+        "theme": {
+          "text": "light",
+          "border": "light",
+          "background": "dark"
+        },
+        "thumbnail": "mdi:shopping",
+        "images": [
+          {
+            "url": "/static/images/projects/fashionkart/fashionkart.png",
+            "size": {
+              "width": 1280,
+              "height": 800
+            }
+          }
+        ],
+        "url": "https://fashionkart.arunjith.site",
+        "technologies": [
+          {
+            "class": "devicon:nodejs",
+            "name": "Node.js"
+          },
+          {
+            "class": "devicon:express",
+            "name": "Express.js"
+          },
+          {
+            "class": "devicon:mongodb",
+            "name": "MongoDB"
+          },
+          {
+            "class": "devicon:amazonwebservices-wordmark",
+            "name": "AWS"
+          },
+          {
+            "class": "vscode-icons:file-type-ejs",
+            "name": "EJS"
+          }
+        ]
+      },
+      {
+        "title": "Image Gallery",
+        "startDate": "2024",
+        "description": "A full-stack gallery application supporting user authentication, bulk image uploads, and drag-and-drop reordering with edit/delete capabilities.",
+        "theme": {
+          "text": "light",
+          "border": "light",
+          "background": "dark"
+        },
+        "thumbnail": "mdi:image",
+        "images": [
+          {
+            "url": "/static/images/projects/image-gallery/image-gallery.png",
+            "size": {
+              "width": 1280,
+              "height": 800
+            }
+          }
+        ],
+        "url": "https://image-gallery-one-rho.vercel.app/",
+        "technologies": [
+          {
+            "class": "devicon:react",
+            "name": "React"
+          },
+          {
+            "class": "devicon:nodejs",
+            "name": "Node.js"
+          },
+          {
+            "class": "devicon:mongodb",
+            "name": "MongoDB"
+          }
+        ]
+      },
+      {
+        "title": "OpenNow",
+        "startDate": "2024",
+        "description": "A real-time availability platform that eliminates public confusion by verifying if shops or services are currently open, reducing user travel time.",
+        "theme": {
+          "text": "light",
+          "border": "light",
+          "background": "dark"
+        },
+        "thumbnail": "mdi:store-clock-outline",
+        "images": [
+          {
+            "url": "/static/images/projects/opennow/opennow.png",
+            "size": {
+              "width": 1280,
+              "height": 800
+            }
+          }
+        ],
+        "url": "https://open-now-zwfx.vercel.app/",
+        "technologies": [
+          {
+            "class": "devicon:nextjs",
+            "name": "Next.js"
+          },
+          {
+            "class": "devicon:mongodb",
+            "name": "MongoDB"
+          }
+        ]
+      },
+      {
+        "title": "QR Code Generator",
+        "startDate": "2024",
+        "description": "A tool for generating custom QR codes with integrated branding options, such as adding logos in the center.",
+        "theme": {
+          "text": "light",
+          "border": "light",
+          "background": "dark"
+        },
+        "thumbnail": "mdi:qrcode",
+        "images": [
+          {
+            "url": "/static/images/projects/qrcode-generator/qrcode-generator.png",
+            "size": {
+              "width": 1280,
+              "height": 800
+            }
+          }
+        ],
+        "url": "https://custom-qr-generator-ochre.vercel.app/link",
+        "technologies": [
+          {
+            "class": "devicon:react",
+            "name": "React"
+          },
+          {
+            "class": "devicon:typescript",
+            "name": "TypeScript"
+          }
+        ]
+      }
+    ],
+    "ctaText": "View Details"
+  },
+  "skills": {
+    "title": "Skills",
+    "label": "My toolkit",
+    "tagline": "Nine years of production JavaScript, picked up the ecosystem along the way.",
+    "marquee": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL",
+      "AWS",
+      "Docker",
+      "Nginx",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Git",
+      "GitHub Actions",
+      "Socket.IO",
+      "WebRTC"
+    ],
+    "categories": [
+      {
+        "title": "Frontend",
+        "icon": "mdi:monitor",
+        "categoryKey": "frontend"
+      },
+      {
+        "title": "Backend & Cloud",
+        "icon": "mdi:cloud-outline",
+        "categoryKey": "backend"
+      },
+      {
+        "title": "Tooling & DevOps",
+        "icon": "mdi:wrench-outline",
+        "categoryKey": "tooling"
+      }
+    ],
+    "icons": [
+      {
+        "name": "JavaScript",
+        "class": "devicon:javascript",
+        "level": "100",
+        "category": "frontend"
+      },
+      {
+        "name": "TypeScript",
+        "class": "devicon:typescript",
+        "level": "90",
+        "category": "frontend"
+      },
+      {
+        "name": "React",
+        "class": "devicon:react",
+        "level": "95",
+        "category": "frontend"
+      },
+      {
+        "name": "Next.js",
+        "class": "devicon:nextjs",
+        "level": "90",
+        "category": "frontend"
+      },
+      {
+        "name": "HTML5",
+        "class": "devicon:html5",
+        "level": "100",
+        "category": "frontend"
+      },
+      {
+        "name": "CSS3",
+        "class": "devicon:css3",
+        "level": "95",
+        "category": "frontend"
+      },
+      {
+        "name": "Tailwind CSS",
+        "class": "devicon:tailwindcss",
+        "level": "95",
+        "category": "frontend"
+      },
+      {
+        "name": "Bootstrap",
+        "class": "devicon:bootstrap",
+        "level": "85",
+        "category": "frontend"
+      },
+      {
+        "name": "Redux",
+        "class": "devicon:redux",
+        "level": "85",
+        "category": "frontend"
+      },
+      {
+        "name": "jQuery",
+        "class": "devicon:jquery",
+        "level": "80",
+        "category": "frontend"
+      },
+      {
+        "name": "EJS",
+        "class": "vscode-icons:file-type-ejs",
+        "level": "85",
+        "category": "frontend"
+      },
+      {
+        "name": "Chart.js",
+        "class": "simple-icons:chartdotjs",
+        "level": "80",
+        "category": "frontend"
+      },
+      {
+        "name": "Zustand",
+        "class": "logos:zustand",
+        "level": "80",
+        "category": "frontend"
+      },
+      {
+        "name": "Node.js",
+        "class": "devicon:nodejs",
+        "level": "95",
+        "category": "backend"
+      },
+      {
+        "name": "Express.js",
+        "class": "devicon:express",
+        "level": "95",
+        "category": "backend"
+      },
+      {
+        "name": "MongoDB",
+        "class": "devicon:mongodb",
+        "level": "90",
+        "category": "backend"
+      },
+      {
+        "name": "PostgreSQL",
+        "class": "devicon:postgresql",
+        "level": "85",
+        "category": "backend"
+      },
+      {
+        "name": "MySQL",
+        "class": "devicon:mysql",
+        "level": "85",
+        "category": "backend"
+      },
+      {
+        "name": "Firebase",
+        "class": "devicon:firebase",
+        "level": "80",
+        "category": "backend"
+      },
+      {
+        "name": "AWS",
+        "class": "devicon:amazonwebservices-wordmark",
+        "level": "85",
+        "category": "backend"
+      },
+      {
+        "name": "Nginx",
+        "class": "devicon:nginx",
+        "level": "80",
+        "category": "backend"
+      },
+      {
+        "name": "Docker",
+        "class": "devicon:docker",
+        "level": "85",
+        "category": "backend"
+      },
+      {
+        "name": "Socket.IO",
+        "class": "devicon:socketio",
+        "level": "90",
+        "category": "backend"
+      },
+      {
+        "name": "WebRTC",
+        "class": "simple-icons:webrtc",
+        "level": "85",
+        "category": "backend"
+      },
+      {
+        "name": "Git",
+        "class": "devicon:git",
+        "level": "95",
+        "category": "tooling"
+      },
+      {
+        "name": "GitHub",
+        "class": "mdi:github",
+        "level": "95",
+        "category": "tooling"
+      },
+      {
+        "name": "GitHub Actions",
+        "class": "devicon:githubactions",
+        "level": "85",
+        "category": "tooling"
+      },
+      {
+        "name": "NPM",
+        "class": "devicon:npm-wordmark",
+        "level": "95",
+        "category": "tooling"
+      },
+      {
+        "name": "ESLint",
+        "class": "devicon:eslint",
+        "level": "90",
+        "category": "tooling"
+      },
+      {
+        "name": "Postman",
+        "class": "devicon:postman",
+        "level": "90",
+        "category": "tooling"
+      },
+      {
+        "name": "Nodemon",
+        "class": "logos:nodemon",
+        "level": "90",
+        "category": "tooling"
+      },
+      {
+        "name": "Vercel",
+        "class": "devicon:vercel",
+        "level": "90",
+        "category": "tooling"
+      },
+      {
+        "name": "Figma",
+        "class": "devicon:figma",
+        "level": "80",
+        "category": "tooling"
+      },
+      {
+        "name": "Canva",
+        "class": "devicon:canva",
+        "level": "85",
+        "category": "tooling"
+      },
+      {
+        "name": "Adobe Photoshop",
+        "class": "devicon:photoshop",
+        "level": "70",
+        "category": "tooling"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "label": "Let's connect",
+    "tagline": "Let's work together on your next project",
+    "contactInfo": {
+      "title": "Get in touch.",
+      "description": "The fastest way is email. I reply within a working day.",
+      "items": [
+        {
+          "name": "Email",
+          "class": "clarity:email-solid",
+          "value": "arunjith5452@gmail.com",
+          "link": "mailto:arunjith5452@gmail.com"
+        },
+        {
+          "name": "Phone",
+          "class": "clarity:phone-handset-solid",
+          "value": "+91 90725 17452",
+          "link": "tel:+919072517452"
+        },
+        {
+          "name": "LinkedIn",
+          "class": "mdi:linkedin",
+          "value": "in/arunjith-k-s",
+          "link": "https://www.linkedin.com/in/arunjith-k-s/"
+        },
+        {
+          "name": "GitHub",
+          "class": "mdi:github",
+          "value": "arunjith5452",
+          "link": "https://github.com/arunjith5452"
+        },
+        {
+          "name": "LeetCode",
+          "class": "simple-icons:leetcode",
+          "value": "arunjithks",
+          "link": "https://leetcode.com/u/arunjithks/"
+        }
+      ]
+    },
+    "send": {
+      "icon": "mdi:send",
+      "text": "Send Message"
+    },
+    "sendAgain": {
+      "icon": "mdi:email-edit-outline",
+      "text": "Send another message"
+    },
+    "submitting": {
+      "text": "Submitting..."
+    },
+    "error": {
+      "status": "danger",
+      "headerText": "There was a problem sending the message",
+      "bodyText": "Please try again soon, or contact me directly via email or phone",
+      "icon": "mdi:alert-circle"
+    },
+    "success": {
+      "status": "success",
+      "headerText": "Message sent!",
+      "bodyText": "I will be in touch with you shortly to answer your message.",
+      "icon": "mdi:check-circle"
+    },
+    "close": {
+      "icon": "mdi:close",
+      "ariaLabel": "Close notification"
+    }
+  },
+  "footer": {
+    "name": "Arunjith K S",
+    "tagline": "Full Stack Engineer building modern web applications.",
+    "description": "Full Stack Engineer crafting modern web experiences. Open for opportunities.",
+    "social": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/arunjith5452",
+        "class": "fa6-brands:github"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/arunjith-k-s/",
+        "class": "devicon:linkedin"
+      }
+    ],
+    "home": {
+      "text": "Arunjith K S",
+      "url": "/",
+      "ariaLabel": "Back to home"
+    },
+    "navigateText": "Navigate",
+    "elsewhereText": "Elsewhere",
+    "connectText": "Connect",
+    "version": "v3.0 \u00b7 2026",
+    "madeInPrefix": "Made in",
+    "copyright": "Designed & built with care.",
+    "builtWith": {
+      "pretext": "Built with ",
+      "icon": "mdi:heart",
+      "posttext": " & Next.js"
+    }
+  }
+}
