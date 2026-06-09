@@ -344,7 +344,7 @@
             }
           }
         ],
-        "url": "https://custom-qr-generator-ochre.vercel.app/link",
+        "url": "https://custom-qr-generator-ochre.vercel.app",
         "technologies": [
           {
             "class": "devicon:react",
