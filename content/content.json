@@ -172,7 +172,7 @@
       {
         "title": "DevCollab",
         "startDate": "2024",
-        "description": "A full-stack collaboration platform integrating project creators and contributors into a single ecosystem with AI-powered matching and real-time interaction. Features multi-user onboarding with role-based collaboration, Kanban task management, automated GitHub integration using GitHub OAuth, real-time group video calls via WebRTC, and an AI Contributor Recommendation Engine using OpenRouter API.",
+        "description": "A full-stack collaboration platform integrating project creators and contributors into a single ecosystem with AI-powered matching and real-time interaction. Features multi-user onboarding with role-based collaboration, Kanban task management, automated GitHub integration using GitHub OAuth, real-time group video calls via WebRTC, and an AI Contributor Recommendation Engine using OpenRouter API. Built a secure \"escrow\" payment system for tasks. When a creator assigns a task, their payment is held safely in escrow. Once the contributor finishes the work, the money is automatically sent to them.",
         "theme": {
           "text": "light",
           "border": "light",
