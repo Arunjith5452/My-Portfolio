@@ -179,7 +179,7 @@ export interface ContactInfo {
 
 export interface Project {
   title: string;
-  startDate: string;
+  startDate?: string;
   description: string;
   theme: Theme;
   thumbnail: string;

@@ -80,7 +80,7 @@ export const Projects = ({ projects }: { projects: ProjectsProps }) => {
               <div className="proj-card__body">
                 <div className="proj-card__header">
                   <h3 className="proj-card__title">{p.title}</h3>
-                  <span className="proj-card__year">{p.startDate}</span>
+                  {p.startDate && <span className="proj-card__year">{p.startDate}</span>}
                 </div>
                 <p className="proj-card__desc">{descriptionSnippet}</p>
                 <div className="proj-card__footer">

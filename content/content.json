@@ -171,7 +171,6 @@
     "items": [
       {
         "title": "DevCollab",
-        "startDate": "2024",
         "description": "A full-stack collaboration platform integrating project creators and contributors into a single ecosystem with AI-powered matching and real-time interaction. Features multi-user onboarding with role-based collaboration, Kanban task management, automated GitHub integration using GitHub OAuth, real-time group video calls via WebRTC, and an AI Contributor Recommendation Engine using OpenRouter API. Built a secure \"escrow\" payment system for tasks. When a creator assigns a task, their payment is held safely in escrow. Once the contributor finishes the work, the money is automatically sent to them.",
         "theme": {
           "text": "light",
@@ -218,7 +217,6 @@
       },
       {
         "title": "FashionKart",
-        "startDate": "2024",
         "description": "A scalable clothing marketplace focused on high performance, clean user experience, and secure commercial workflows. Features responsive storefront with session-based authentication, cart, wishlist, real-time order tracking, secure payment flows using Razorpay, and an advanced admin dashboard. Built with a custom wallet system and optimized discount engine.",
         "theme": {
           "text": "light",
@@ -261,7 +259,6 @@
       },
       {
         "title": "Image Gallery",
-        "startDate": "2024",
         "description": "A full-stack gallery application supporting user authentication, bulk image uploads, and drag-and-drop reordering with edit/delete capabilities.",
         "theme": {
           "text": "light",
@@ -296,7 +293,6 @@
       },
       {
         "title": "OpenNow",
-        "startDate": "2024",
         "description": "A real-time availability platform that eliminates public confusion by verifying if shops or services are currently open, reducing user travel time.",
         "theme": {
           "text": "light",
@@ -327,7 +323,6 @@
       },
       {
         "title": "QR Code Generator",
-        "startDate": "2024",
         "description": "A tool for generating custom QR codes with integrated branding options, such as adding logos in the center.",
         "theme": {
           "text": "light",
