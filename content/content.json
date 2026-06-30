@@ -96,12 +96,12 @@
       }
     },
     "cv": {
-      "download": "arunjith-resume.pdf"
+      "download": "Arunjith_Resume.pdf"
     },
     "cta": {
       "primary": {
         "text": "Download CV",
-        "url": "/static/documents/arunjith-resume.pdf",
+        "url": "/static/documents/Arunjith_Resume.pdf",
         "icon": "mdi:download",
         "ariaLabel": "Download CV as PDF"
       },
