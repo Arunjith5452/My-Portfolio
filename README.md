@@ -41,8 +41,6 @@ This repo contains the code for my online web portfolio. It is built using [Next
 - The `production` pipeline will trigger, deploying to the DigitalOcean project `portfolio`
 - Lastly, create a pull request from `main` back into `develop` and merge.
 
-## npm scripts
-
 ### Build and dev scripts
 
 - `dev` – start Next.js dev server
