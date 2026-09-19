@@ -3,7 +3,7 @@
 import { MapContainer, TileLayer } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 
-const LOCATION: [number, number] = [11.1534, 75.8925];
+const LOCATION: [number, number] = [12.5036, 74.9907];
 
 export const LocationMap = () => {
   return (

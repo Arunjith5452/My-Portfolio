@@ -1,10 +1,4 @@
-/* =============================================================
-   Theme Variables — Arunjith K S Portfolio v3
-   Layout, radii, shadows, motion, typography, colors
-   ============================================================= */
-
 :root {
-  /* Layout */
   --max-width: 1280px;
   --default-padding-x: 1.25rem;
   --default-padding-y: 1.25rem;
@@ -17,7 +11,6 @@
   --padding-x-xlarge: 2.5rem;
   --padding-y-xlarge: 2.5rem;
 
-  /* Radii — distinct scale, not a linear ramp */
   --radius-xs: 3px;
   --radius-sm: 10px;
   --radius-md: 12px;
@@ -26,25 +19,21 @@
   --radius-2xl: 20px;
   --radius-pill: 100px;
 
-  /* Elevation */
   --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.06);
   --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.08);
   --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.12);
   --shadow-nav: 0 6px 32px rgba(0, 0, 0, 0.4), 0 0 0 0.5px rgba(255, 255, 255, 0.06) inset;
 
-  /* Motion */
   --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
   --dur-fast: 0.2s;
   --dur-med: 0.3s;
   --dur-slow: 0.4s;
 
-  /* Typography — system stack + JetBrains Mono display */
   --font-sans:
     var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
     Arial, sans-serif;
   --font-display: var(--font-jetbrains-mono), 'JetBrains Mono', 'SF Mono', ui-monospace, monospace;
 
-  /* Type scale */
   --fs-display: clamp(2rem, 5vw, 5.5rem);
   --fs-h1: 2.75rem;
   --fs-h1-mob: 2.25rem;
@@ -59,20 +48,17 @@
   --fs-2xs: 0.75rem;
   --fs-tiny: 0.6875rem;
 
-  /* Line heights */
   --lh-tight: 1.2;
   --lh-snug: 1.3;
   --lh-body: 1.5;
   --lh-loose: 1.75;
 
-  /* Weights */
   --fw-regular: 400;
   --fw-medium: 500;
   --fw-semibold: 600;
   --fw-bold: 700;
   --fw-heavy: 800;
 
-  /* Tracking */
   --tr-display: -2px;
   --tr-title: -0.5px;
   --tr-body: 0;
@@ -80,9 +66,6 @@
   --tr-pill: 0.3px;
 }
 
-/* =============================================================
-   Dark Theme (default) — "Ember" brand
-   ============================================================= */
 [data-theme='dark'] {
   --bg-primary: #160d09;
   --bg-secondary: #241510;
@@ -112,15 +95,11 @@
   --badge-bg-secondary: #3a1f12;
   --bs-card-color: #f8f9fa;
 
-  /* Signals — "Open to work" is the only non-brand status color */
   --status-ok: #22c55e;
   --status-ok-bg: rgba(34, 197, 94, 0.08);
   --status-ok-br: rgba(34, 197, 94, 0.25);
 }
 
-/* =============================================================
-   Light Theme
-   ============================================================= */
 [data-theme='light'] {
   --bg-primary: #fdfaf7;
   --bg-secondary: #f9f2ea;
@@ -158,9 +137,6 @@
   --status-ok-br: rgba(22, 163, 74, 0.15);
 }
 
-/* =============================================================
-   Base body
-   ============================================================= */
 body {
   background-color: var(--bg-primary);
   color: var(--text-primary);

@@ -1,0 +1,281 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary, #160d09);
+  overflow: hidden;
+}
+
+.orb1,
+.orb2 {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.orb1 {
+  width: 480px;
+  height: 480px;
+  top: -120px;
+  left: -120px;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.18) 0%, transparent 70%);
+  animation: orbDrift1 8s ease-in-out infinite alternate;
+}
+
+.orb2 {
+  width: 420px;
+  height: 420px;
+  bottom: -100px;
+  right: -100px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+  animation: orbDrift2 10s ease-in-out infinite alternate;
+}
+
+@keyframes orbDrift1 {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(40px, 30px) scale(1.1); }
+}
+
+@keyframes orbDrift2 {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(-30px, -40px) scale(1.08); }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.logoWrap {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.logoSvg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ringRotate {
+  transform-origin: 40px 40px;
+  animation: spinRing 6s linear infinite;
+}
+
+@keyframes spinRing {
+  to { transform: rotate(360deg); }
+}
+
+.hexDraw {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: drawHex 1.4s cubic-bezier(0.23, 1, 0.32, 1) 0.3s forwards;
+}
+
+@keyframes drawHex {
+  to { stroke-dashoffset: 0; }
+}
+
+.initials {
+  font-family: var(--font-display, 'JetBrains Mono', monospace);
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  opacity: 0;
+  animation: fadeIn 0.4s ease 1.2s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.logoGlow {
+  position: absolute;
+  bottom: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 20px;
+  background: radial-gradient(ellipse, rgba(14, 165, 233, 0.45) 0%, transparent 70%);
+  filter: blur(6px);
+  animation: glowPulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {
+    opacity: 0.6;
+    transform: translateX(-50%) scaleX(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(-50%) scaleX(1.1);
+  }
+}
+
+.name {
+  font-family: var(--font-display, 'JetBrains Mono', monospace);
+  font-size: clamp(1.25rem, 3vw, 1.625rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(90deg, #38bdf8 0%, #c084fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 6px;
+}
+
+.role {
+  font-family: var(--font-sans, sans-serif);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--text-muted, #808080);
+  margin-bottom: 40px;
+}
+
+.progressWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 220px;
+}
+
+.progressTrack {
+  width: 100%;
+  height: 2px;
+  background: var(--border-color, rgba(255, 255, 255, 0.1));
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 100px;
+  background: linear-gradient(90deg, #0ea5e9 0%, #8b5cf6 60%, #c084fc 100%);
+  transition: width 0.08s linear;
+  box-shadow: 0 0 8px rgba(14, 165, 233, 0.6);
+}
+
+.progressLabel {
+  font-family: var(--font-display, 'JetBrains Mono', monospace);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--text-muted, #808080);
+  letter-spacing: 1px;
+}
+
+.cornerTL,
+.cornerBR {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.cornerTL {
+  top: 24px;
+  left: 24px;
+  background: #0ea5e9;
+  box-shadow: 0 0 8px rgba(14, 165, 233, 0.7);
+  animation: blinkDot 1.8s ease-in-out infinite;
+}
+
+.cornerBR {
+  bottom: 24px;
+  right: 24px;
+  background: #8b5cf6;
+  box-shadow: 0 0 8px rgba(139, 92, 246, 0.7);
+  animation: blinkDot 1.8s ease-in-out 0.9s infinite;
+}
+
+@keyframes blinkDot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.25; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ringRotate,
+  .orb1,
+  .orb2,
+  .logoGlow,
+  .cornerTL,
+  .cornerBR {
+    animation: none;
+  }
+
+  .hexDraw {
+    stroke-dashoffset: 0;
+    animation: none;
+  }
+
+  .initials {
+    opacity: 1;
+    animation: none;
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 480px), (max-height: 600px) {
+  .logoWrap {
+    width: 96px;
+    height: 96px;
+    margin-bottom: 20px;
+  }
+
+  .role {
+    margin-bottom: 28px;
+  }
+
+  .progressWrap {
+    width: min(220px, 75vw);
+  }
+
+  .cornerTL {
+    top: max(16px, env(safe-area-inset-top));
+    left: max(16px, env(safe-area-inset-left));
+  }
+
+  .cornerBR {
+    bottom: max(16px, env(safe-area-inset-bottom));
+    right: max(16px, env(safe-area-inset-right));
+  }
+}
+
+@media (min-width: 1920px) {
+  .logoWrap {
+    width: 140px;
+    height: 140px;
+  }
+
+  .progressWrap {
+    width: 260px;
+  }
+}
+

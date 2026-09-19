@@ -19,10 +19,7 @@
       "@/*": ["./*"],
       "components/*": ["./components/*"],
       "contexts/*": ["./contexts/*"],
-      "utils/*": ["./utils/*"],
-      "config": ["./config/config.ts"],
-      "icons": ["./icons"],
-      "scss/*": ["./scss/*"]
+      "utils/*": ["./utils/*"]
     },
     "plugins": [
       {

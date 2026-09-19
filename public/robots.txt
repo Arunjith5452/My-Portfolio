@@ -1,14 +1,16 @@
-# *
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Googlebot
 User-agent: Googlebot
 Allow: /
+Disallow: /api/
 
 # Bingbot
 User-agent: Bingbot
 Allow: /
+Disallow: /api/
 
 # Host
 Host: https://portfolio.arunjith.com

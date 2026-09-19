@@ -181,7 +181,6 @@ const ProjectDetailsModal = ({
           }}
           onTransitionEnd={handleTransitionEnd}
         >
-          {/* Clone of last slide (prepended) */}
           <div className="project-details__carousel__slide" aria-hidden="true">
             <Image
               src={lastImage.url}
@@ -194,7 +193,6 @@ const ProjectDetailsModal = ({
             />
           </div>
 
-          {/* Real slides */}
           {images.map(({ url: imageUrl, size, alt: imageAlt }, i) => (
             <div
               key={i}
@@ -228,7 +226,6 @@ const ProjectDetailsModal = ({
             </div>
           ))}
 
-          {/* Clone of first slide (appended) */}
           <div className="project-details__carousel__slide" aria-hidden="true">
             <Image
               src={firstImage.url}

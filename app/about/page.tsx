@@ -9,7 +9,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Senior full stack engineer based in Peterborough, UK. Nine years shipping React, Next.js & Azure at IBM, ADP, ERGO.',
+    'Full stack developer based in Kasaragod, Kerala, India. Experienced in building scalable web applications using React, Next.js, Node.js, and modern web architecture.',
   alternates: { canonical: '/about' },
 };
 

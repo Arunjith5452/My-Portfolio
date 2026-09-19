@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createTransport } from 'nodemailer';
 
-const senderEmail = 'portfolio@arunjith.com';
 const receiverEmail = 'arunjith.5452@gmail.com';
 const emailSubject = 'New Portfolio Message';
 

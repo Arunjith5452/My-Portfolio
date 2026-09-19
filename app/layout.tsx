@@ -15,6 +15,7 @@ import { Header } from '@/components/Header/Header';
 import { Footer } from '@/components/Footer/Footer';
 import { Background } from '@/components/Background/Background';
 import { ScrollProgress } from '@/components/ScrollProgress/ScrollProgress';
+import { LoadingScreen } from '@/components/LoadingScreen/LoadingScreen';
 
 import type { Metadata, Viewport } from 'next';
 
@@ -173,7 +174,7 @@ function JsonLd() {
     sameAs,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Kakkanchery',
+      addressLocality: 'Kasaragod',
       addressRegion: 'Kerala',
       addressCountry: 'IN',
     },
@@ -239,6 +240,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       </head>
       <body data-theme="dark" suppressHydrationWarning>
         <ClientProviders>
+          <LoadingScreen />
           <ScrollProgress />
           <Header header={content.header} navItems={content.global.navItems} />
           <main id="main-content">
